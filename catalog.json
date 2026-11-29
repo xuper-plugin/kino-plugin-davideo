@@ -51,6 +51,12 @@
       "kind": "docs"
     },
     {
+      "repo": "xuper-plugin/kino-plugin-cinecalidad",
+      "name": "CineCalidad",
+      "kind": "movies",
+      "needsResolver": true
+    },
+    {
       "repo": "xuper-plugin/kino-plugin-cinehdplus",
       "name": "CineHD Plus",
       "kind": "movies",
