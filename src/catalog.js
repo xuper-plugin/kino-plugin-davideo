@@ -15,10 +15,9 @@ export const RESOLVER = { repo: "xuper-plugin/kino-plugin-kino-resolver", name: 
 // Da-Video's sheet offers the resolver first while it is missing (owner, 2026-11-23). snapshot: its repository keeps a ready Home
 // (home/index.json and home/<tab>.json, refreshed every 6 hours): Da-Video's Contenido tab is made of them.
 export const BUILT_IN_PLUGINS = [
-  // Preferred first (owner, 2026-11-23): Xuper, Movie+, ZappTV, HDFull, and Ultra Hd right after HDFull (owner, 2026-11-24);
+  // Preferred first (owner, 2026-11-23): Xuper, ZappTV, HDFull, and Ultra Hd right after HDFull (owner, 2026-11-24);
   // then the rest.
   { repo: "xuper-plugin/kino-plugin-xuper", name: "Xuper", kind: "live" },
-  { repo: "xuper-plugin/kino-plugin-movieplus", name: "Movie+", kind: "movies" },
   { repo: "xuper-plugin/kino-plugin-zapptv", name: "ZappTV", kind: "live" },
   { repo: "xuper-plugin/kino-plugin-hdfull", name: "HDFull", kind: "movies", needsResolver: true },
   // Movies, series and live TV from the service's own servers (no resolver, no setup: it picks a server by itself); its
@@ -61,7 +60,7 @@ export const BUILT_IN_PLUGINS = [
 
 /** The search's first rows (owner, 2026-11-23; Ultra Hd right after HDFull, 2026-11-24), when the person has them on; the rest
  * follow in the catalog's order. */
-export const BUILT_IN_SEARCH_FIRST = ["xuper-plugin/kino-plugin-hdfull", "xuper-plugin/kino-plugin-ultrahd", "xuper-plugin/kino-plugin-movieplus",
+export const BUILT_IN_SEARCH_FIRST = ["xuper-plugin/kino-plugin-hdfull", "xuper-plugin/kino-plugin-ultrahd",
   "xuper-plugin/kino-plugin-xuper", "xuper-plugin/kino-plugin-zapptv"];
 
 // ---- catalog.json ----------------------------------------------------------------------------------------------------------

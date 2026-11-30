@@ -801,10 +801,9 @@ var LOGO_ASPECT = "1:1";
 var OWNER = "xuper-plugin";
 var RESOLVER = { repo: "xuper-plugin/kino-plugin-kino-resolver", name: "Kino Resolver" };
 var BUILT_IN_PLUGINS = [
-  // Preferred first (owner, 2026-11-23): Xuper, Movie+, ZappTV, HDFull, and Ultra Hd right after HDFull (owner, 2026-11-24);
+  // Preferred first (owner, 2026-11-23): Xuper, ZappTV, HDFull, and Ultra Hd right after HDFull (owner, 2026-11-24);
   // then the rest.
   { repo: "xuper-plugin/kino-plugin-xuper", name: "Xuper", kind: "live" },
-  { repo: "xuper-plugin/kino-plugin-movieplus", name: "Movie+", kind: "movies" },
   { repo: "xuper-plugin/kino-plugin-zapptv", name: "ZappTV", kind: "live" },
   { repo: "xuper-plugin/kino-plugin-hdfull", name: "HDFull", kind: "movies", needsResolver: true },
   // Movies, series and live TV from the service's own servers (no resolver, no setup: it picks a server by itself); its
@@ -847,7 +846,6 @@ var BUILT_IN_PLUGINS = [
 var BUILT_IN_SEARCH_FIRST = [
   "xuper-plugin/kino-plugin-hdfull",
   "xuper-plugin/kino-plugin-ultrahd",
-  "xuper-plugin/kino-plugin-movieplus",
   "xuper-plugin/kino-plugin-xuper",
   "xuper-plugin/kino-plugin-zapptv"
 ];

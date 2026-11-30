@@ -3,7 +3,6 @@
   "searchFirst": [
     "xuper-plugin/kino-plugin-hdfull",
     "xuper-plugin/kino-plugin-ultrahd",
-    "xuper-plugin/kino-plugin-movieplus",
     "xuper-plugin/kino-plugin-xuper",
     "xuper-plugin/kino-plugin-zapptv"
   ],
@@ -12,11 +11,6 @@
       "repo": "xuper-plugin/kino-plugin-xuper",
       "name": "Xuper",
       "kind": "live"
-    },
-    {
-      "repo": "xuper-plugin/kino-plugin-movieplus",
-      "name": "Movie+",
-      "kind": "movies"
     },
     {
       "repo": "xuper-plugin/kino-plugin-zapptv",

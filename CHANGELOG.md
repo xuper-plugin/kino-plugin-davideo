@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2
+
+- Movie+ leaves the list: it is being deprecated
+
 ## 0.5.1
 
 - KingRed joins the plugins Da-Video searches and offers to install
