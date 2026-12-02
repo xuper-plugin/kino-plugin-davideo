@@ -1,7 +1,7 @@
 {
   "id": "davideo",
   "name": "Da-Video",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -78,6 +78,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "8e673df13b9f65536867a2ae70549eafc2b6e1dcc80b1f091d1acfd98d4aa05336a40ace2bc1c136c075ffae7da7d94b0ff6c9ef298dcb65fa4760a4e89e1c04"
+    "value": "0e0acc7f1dbe2b5b5e830a35b9cd191cc386ca21b6699f823838a3571d08083adf752aea935bdefa72871eeaf661958ee89e8b7d7ad8147f3da5222d61a9f901"
   }
 }

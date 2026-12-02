@@ -15,8 +15,9 @@ export const RESOLVER = { repo: "xuper-plugin/kino-plugin-kino-resolver", name: 
 // Da-Video's sheet offers the resolver first while it is missing (owner, 2026-11-23). snapshot: its repository keeps a ready Home
 // (home/index.json and home/<tab>.json, refreshed every 6 hours): Da-Video's Contenido tab is made of them.
 export const BUILT_IN_PLUGINS = [
-  // Preferred first (owner, 2026-11-23): Xuper, ZappTV, HDFull, and Ultra Hd right after HDFull (owner, 2026-11-24);
-  // then the rest.
+  // Preferred first (owner, 2026-11-23): MegaVideo before everything (owner, 2026-12-02), then Xuper, ZappTV, HDFull, and Ultra Hd
+  // right after HDFull (owner, 2026-11-24); then the rest.
+  { repo: "xuper-plugin/kino-plugin-megavideo", name: "MegaVideo", kind: "movies", needsResolver: true },
   { repo: "xuper-plugin/kino-plugin-xuper", name: "Xuper", kind: "live" },
   { repo: "xuper-plugin/kino-plugin-zapptv", name: "ZappTV", kind: "live" },
   { repo: "xuper-plugin/kino-plugin-hdfull", name: "HDFull", kind: "movies", needsResolver: true },
@@ -28,6 +29,7 @@ export const BUILT_IN_PLUGINS = [
   { repo: "xuper-plugin/kino-plugin-animes-es", name: "AnimES", kind: "anime" },
   // Documentaries in Spanish from their own site (no resolver); its catalog door (0.2.5) answers the search.
   { repo: "xuper-plugin/kino-plugin-areadocumental", name: "Área Documental", kind: "docs" },
+  { repo: "xuper-plugin/kino-plugin-cinecalidad", name: "CineCalidad", kind: "movies", needsResolver: true },
   { repo: "xuper-plugin/kino-plugin-cinehdplus", name: "CineHD Plus", kind: "movies", needsResolver: true, snapshot: true },
   // Movies and series from TMDB, the video from Cinejoy's own public player in the hidden browser (no resolver); its catalog
   // door (1.1.1) answers the search.
