@@ -8,7 +8,7 @@ Todos tus plugins de video de **xuper-plugin** en un solo lugar, para [Kino](htt
   configurar o abrir cada uno. Los que faltan, con su botón de Instalar.
 - **El corazón:** Kino Resolver, que abre los servidores de casi todos tus plugins, siempre al día.
 - **Al día solos:** un trabajo en segundo plano revisa tus plugins de xuper-plugin cada 4 horas (puedes elegir 5 o 6 en
-  Ajustes ▸ Plugins ▸ Da-Video) y los actualiza sin pedirte permiso cada vez. Lo apruebas una sola vez al instalar Da-Video
+  los ajustes de Da-Video) y los actualiza sin pedirte permiso cada vez. Lo apruebas una sola vez al instalar Da-Video
   (la línea en rojo) y solo vale para plugins firmados con la misma llave de autor que Da-Video.
 
 Usa la federación de plugins de Kino (apiVersion 31): una entrada `consumes` por autor (`kino.plugins.callAll`), la capacidad
