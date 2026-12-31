@@ -5,6 +5,7 @@
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
+  "screenshots": ["previews/1.jpg", "previews/2.jpg"],
   "description": "Todos tus plugins de video en uno: busca en los que tienes, instala los que faltan, configúralos y mantenlos al día solos.",
   "author": "xuper-plugin",
   "homepage": "https://github.com/xuper-plugin/kino-plugin-davideo",
